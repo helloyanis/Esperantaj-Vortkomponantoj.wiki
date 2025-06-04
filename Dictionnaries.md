@@ -12,13 +12,13 @@ There are 2 types of dictionnary imports, the system dictionnary and the file-ba
 
 ### The system dictionnary
 
-This is a small dictionnary containing some components to help you get started with the app and understand how component building works. It's not complete but can give you some helpful information about how it works!
+This is an Esperanto to english dictionnary containing many components to get you started right away. It's recommended you use it when you first start using the app! It can also give you some helpful information about how the website works!
 
 To obtain it, you need to not have any components. So, after you first start the site, or if you delete all your components, you'll see a button which will import  it for you!
 
 ### File imports
 
-You can import a file with component data that someone else exported from their site.
+You can import a file with component data that someone else exported from their browser.
 
 **Be careful! Importing files deletes all your saved components!**
 
