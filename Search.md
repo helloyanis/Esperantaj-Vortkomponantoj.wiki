@@ -21,4 +21,4 @@ If you searched for something that is a component, it will display this componen
     - Its type (`prefikso`, `radiko`, `sufikso` is nonexistant or incorrect)
     - Its `Postpovas` or `Antaŭpovas` have values which are invalid
     - The component is not in the dictionnary
-- Sometimes, search can wrongly detect ambiguous words. Which means it still shows, follows all the rules you gave it but it's not a valid word in Esperanto. If that happens, please contact me by opening an issue and giving me the word you try to search for and your dictionnary file.
+- Sometimes, search can wrongly detect ambiguous words. Which means it still shows, follows all the rules you gave it but it's not a valid word in Esperanto. This is probably because the word can be built in multiple ways with the components you have but it doesn't pick the right one. Currently, the search uses an algorithm which will rank all the possibilities, and pick the one that is most likely to be an actual word, however this algorithm can be flawed. If that happens, please contact me by opening an issue and giving me the word you try to search for and your dictionnary file.
