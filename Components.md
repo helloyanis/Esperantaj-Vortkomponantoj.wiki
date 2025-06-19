@@ -23,7 +23,7 @@ With components, you would find that `Mal` means "The opposite of" and then know
 
 ### When first starting the website
 
-At first, there will be no components stored in the site's database. The tool is completely new at the time I'm writing this and no full dictionnary was made yet. However, you can either add your own components (See below), or import some pre-made ones (See the dictionnaries page on the sidebar of this wiki).
+At first, there will be no components stored in the site's database. However, you can either add your own components (See below), or import some pre-made ones for Esperanto -> English (See the dictionnaries page on the sidebar of this wiki).
 
 ### Adding components
 
