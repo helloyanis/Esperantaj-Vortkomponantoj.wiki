@@ -22,11 +22,11 @@ You can import a file with component data that someone else exported from their 
 
 **Be careful! Importing files deletes all your saved components!**
 
-To do so, click on the file upload icom in the top right (The one with an up arrow) and pick the file! Then watch as all your list gets built with the components in the file!
+To do so, click on the file upload option in the top right menu (The one with an up arrow) and pick the file! Then watch as all your list gets built with the components in the file!
 
 ## Exporting your dictionnary
 
 You can share your current dictionnary as a file for others to use!
-To do so, click on the file download icon in the top right (The one with a down arrow). You'll get a .json file you can then import later on another device!
+To do so, click on the file download option in the top right menu (The one with a down arrow). You'll get a .json file you can then import later on another device!
 
 Exporting does not delete your data, so you're safe to do as many as you want!

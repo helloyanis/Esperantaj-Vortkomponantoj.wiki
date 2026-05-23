@@ -41,7 +41,7 @@ Let's add the component `Mal` from the word `Malgrandaj` :
 
     Words always follow this pattern :
 
-    `Prefix(es)` -> `Radical (just one)` -> `Suffix(es)`
+    `Prefix(es)` -> `Radical (One or many)` -> `Suffix(es)`
 
     - Select `Radiko` if it's the word root. In our example, `grand` is the word root.
     - Select `Prefikso` if it's a prefix, placed before the word root. Here, `Mal` is a prefix
